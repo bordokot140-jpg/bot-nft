@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#050d24">
+  <title>Кот помощник</title>
+  <link rel="icon" href="logo-face.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body class="winter">
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="splash" id="splash" aria-label="Загрузка">
+    <div class="sp-stars"></div>
+    <div class="sp-logo"><i class="ring r1"></i><i class="ring r2"></i><i class="ring r3"></i><img src="logo.webp" alt="Кот помощник"></div>
+    <h1 class="sp-title">Кот помощник</h1>
+    <p class="sp-sub" id="spSub">Надеваю очки…</p>
+    <div class="sp-bar" id="spBar"><i></i></div>
+  </div>
+
+  <div class="bg" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    <div class="stars" id="stars"></div>
+  </div>
+
+  <header class="top">
+    <div class="brand"><span class="logo"><img src="logo-face.webp" alt=""></span><b>Кот помощник</b></div>
+    <button class="status" id="status" data-act="toggle" aria-label="Включить или выключить поиск">
+      <i class="dot"></i><span id="statusText">…</span>
+    </button>
+  </header>
+
+  <main class="app" id="view"></main>
+
+  <nav class="tabs" id="tabs">
+    <i class="indicator" id="indicator"></i>
+    <button data-tab="feed" class="active">
+      <svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Лента</span><u class="pip"></u>
+    </button>
+    <button data-tab="filter">
+      <svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Фильтр</span>
+    </button>
+    <button data-tab="tariffs">
+      <svg viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M9 3l3 6 3-6M12 21L9 9M12 21l3-12"/></svg><span>Тарифы</span>
+    </button>
+    <button data-tab="profile">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span>Профиль</span>
+    </button>
+  </nav>
+
+  <div class="sheet" id="sheet"></div>
+  <div class="toasts" id="toasts"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
